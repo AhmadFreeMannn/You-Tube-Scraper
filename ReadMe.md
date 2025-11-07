@@ -41,8 +41,3 @@ This Python script uses **Selenium** and **Undetected ChromeDriver** to:
 
    -Open the latest uploaded video automatically
 
-📂 youtube-scraper-phase1/
- ├── main.py                # Main Python script
- ├── requirements.txt       # Dependencies
- ├── .gitignore             # Ignored files/folders
- └── README.md              # Project description
