@@ -1,0 +1,12 @@
+# Virtual environment
+Include/
+Lib/
+Scripts/
+pyvenv.cfg
+
+# Drivers
+chromedriver.exe
+msedgedriver.exe
+
+# Cache
+__pycache__/
